@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+venv/
+*.tar.gz
+*.xlsx
+*.csv
+analysis_results/*
